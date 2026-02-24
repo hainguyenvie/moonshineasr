@@ -11,15 +11,22 @@ Repository này chứa các đoạn mã nguồn và script hỗ trợ chạy nh�
 
 ## 📝 Cài đặt môi trường
 
-Sử dụng script có sẵn để cài đặt tự động vào một virtual environment (`vi_asr_venv`).
+Bạn nên tạo một môi trường ảo (virtual environment) để tránh xung đột thư viện. Các script setup dưới đây sẽ tự động tạo thư mục `vi_asr_venv` và cài đặt các thư viện cần thiết.
 
 **Trường hợp 1: Chạy Moonshine Native (thư viện moonshine-voice)**
+
+Dành cho phiên bản chạy qua thư viện Moonshine gốc (nhẹ hơn, thiết kế tối ưu cho ASR). Các thư viện được cài đặt gồm: `moonshine-voice`, `sounddevice`, `numpy`.
+*(Lưu ý: Nếu gặp lỗi thiếu thư viện portaudio cho sounddevice, hãy chạy lệnh `sudo apt-get install libportaudio2` trước).*
+
 ```bash
 ./setup_vi_asr.sh
 source vi_asr_venv/bin/activate
 ```
 
 **Trường hợp 2: Chạy Moonshine sử dụng HuggingFace Transformers**
+
+Dành cho việc chạy qua hệ sinh thái HuggingFace. Các thư viện được cài đặt gồm: `torch`, `transformers`, `scipy`, `sounddevice`, `numpy`.
+
 ```bash
 ./setup_vi_asr_hf.sh
 source vi_asr_venv/bin/activate
