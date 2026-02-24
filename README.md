@@ -2,6 +2,9 @@
 
 Repository này chứa các đoạn mã nguồn và script hỗ trợ chạy nhận dạng giọng nói (ASR) tiếng Việt bằng mô hình **Moonshine**, cũng như so sánh hiệu năng với các mô hình khác (Parakeet, Zipformer).
 
+🔗 **Link tải Model Weights / Xem chi tiết thuật toán tại Hugging Face:**
+[UsefulSensors/moonshine-base-vi](https://huggingface.co/UsefulSensors/moonshine-base-vi)
+
 ## 🚀 Tính năng
 
 - Nhận dạng giọng nói tiếng Việt theo thời gian thực (Real-time).
